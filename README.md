@@ -8,5 +8,5 @@ Skills Used/Required: (Basic)HTML, GIT, GitHub
 Things I learned:
 1.How to make repository in GitHub
 2.How to clone ${repository} to local machine
-3.How to 
+3.HTML boilerplate code
 4.
